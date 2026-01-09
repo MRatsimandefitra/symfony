@@ -168,6 +168,8 @@ abstract class Kernel implements KernelInterface, RebootableInterface, Terminabl
 
     public function handle(Request $request, int $type = HttpKernelInterface::MAIN_REQUEST, bool $catch = true): Response
     {
+        echo 'toto';
+        die();
         if (!$this->container) {
             $this->preBoot();
         }
